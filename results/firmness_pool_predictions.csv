@@ -1,0 +1,991 @@
+protocol,held_out,model,study,cell,temperature_c,y_true,y_pred
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.8393335744065344
+Leave one study out,Kim1998,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.8393335744065344
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8761897921434029
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8201575436937002
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.7677085518562995
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.8761897921434029
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.7677085518562995
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.6726583964776838
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.6296419601631102
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.8761897921434029
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.7677085518562995
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.6726583964776838
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.6296419601631102
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8761897921434029
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.7677085518562995
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.7186136677338271
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.6726583964776838
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.8761897921434029
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.7677085518562995
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.6726583964776838
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.6296419601631102
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.8761897921434029
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.7677085518562995
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.6726583964776838
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.6296419601631102
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.8761897921434029
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.7677085518562995
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.7186136677338271
+Leave one study out,Kim1998,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.6726583964776838
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9245820450752703
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8890336167064263
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8548519580755692
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.9742169839012768
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.9490987317217005
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.9246281038424421
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.9126304140331817
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.9742169839012768
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.9490987317217005
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.9246281038424421
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.9126304140331817
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.9245820450752703
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8548519580755692
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.8219845194750917
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.790380771634109
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9742169839012768
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.9490987317217005
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.9246281038424421
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.9126304140331817
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.9742169839012768
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.9490987317217005
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.9246281038424421
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.9126304140331817
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.9245820450752703
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.8548519580755692
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.8219845194750917
+Leave one study out,Kim1998,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.790380771634109
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9308543747576038
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8980956983446043
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8664898670053695
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.9765829959137277
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.9537143479078318
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.9313812151257376
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.9204115365907328
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.9765829959137277
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.9537143479078318
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.9313812151257376
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.9204115365907328
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.9308543747576038
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8664898670053695
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.8359963097550602
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.8065758833850825
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9765829959137277
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.9537143479078318
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.9313812151257376
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.9204115365907328
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.9765829959137277
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.9537143479078318
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.9313812151257376
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.9204115365907328
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.9308543747576038
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.8664898670053695
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.8359963097550602
+Leave one study out,Kim1998,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.8065758833850825
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8930143624536873
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8495355280389052
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8495355280389052
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,1.0304860027780314
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,1.0304860027780314
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,1.0304860027780314
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,1.0304860027780314
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,1.0304860027780314
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,1.0304860027780314
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.9673411370359859
+Leave one study out,Kim1998,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.9673411370359859
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9012241496261008
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8532061825822248
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8532061825822248
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,1.0189115462246052
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,1.0189115462246052
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,1.0189115462246052
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,1.0189115462246052
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,1.0189115462246052
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,1.0189115462246052
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.982182143802527
+Leave one study out,Kim1998,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.982182143802527
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.7736909323116218
+Leave one study out,Nunes2002,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7736909323116218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.8090710977407245
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7969192320258602
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8090710977407245
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.7969192320258602
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.8090710977407245
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7969192320258602
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.8090710977407245
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7969192320258602
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8090710977407245
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7969192320258602
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.8994837951518218
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8859739734292268
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8090710977407245
+Leave one study out,Nunes2002,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7969192320258602
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.711701452935037
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.4153012236687454
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.5065189581098426
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.29557048429074484
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9231874793356752
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.5387102812037772
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8522751220021578
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.49733058659672785
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.4324407186185465
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.252343393238607
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.821187869950541
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.47919015177775665
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.6743495177539067
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.3935051400396524
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.711701452935037
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.4153012236687454
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.5065189581098426
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.29557048429074484
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9231874793356752
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.5387102812037772
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8522751220021578
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.49733058659672785
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.4324407186185465
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.252343393238607
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.821187869950541
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.47919015177775665
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.6743495177539067
+Leave one study out,Nunes2002,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.3935051400396524
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.709696543543779
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.3972676878400296
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.503669183917987
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.28193950492169795
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9225756584270101
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.5164312860404714
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8511458455220312
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.4764469337510955
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.42043199506028617
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.23534572359273073
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8157710236630594
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.4566451271683927
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.6654823630482759
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.37251786284090765
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.709696543543779
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.3972676878400296
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.503669183917987
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.28193950492169795
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9225756584270101
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.5164312860404714
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8511458455220312
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.4764469337510955
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.42043199506028617
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.23534572359273073
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.8157710236630594
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.4566451271683927
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.6654823630482759
+Leave one study out,Nunes2002,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.37251786284090765
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.6300140401003386
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.6300140401003386
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.9309210731278525
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.9309210731278525
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.9309210731278525
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.9309210731278525
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.6300140401003386
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.6300140401003386
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.9309210731278525
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.9309210731278525
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7328049771298818
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,1.00393512692305
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.9309210731278525
+Leave one study out,Nunes2002,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.9309210731278525
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.6512643678160952
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.6512643678160952
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.9043448275862096
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.9043448275862096
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.9043448275862096
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.9043448275862096
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.6512643678160952
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.6512643678160952
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.9043448275862096
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.9043448275862096
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7935172413793123
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.9595402298850545
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.9043448275862096
+Leave one study out,Nunes2002,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.9043448275862096
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.8393335744065344
+Leave one temperature out,2 C,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.8393335744065344
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8761897921434029
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8201575436937002
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.7677085518562995
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.8761897921434029
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.7677085518562995
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.6726583964776838
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.6296419601631102
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.8761897921434029
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.7677085518562995
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.6726583964776838
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.6296419601631102
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8761897921434029
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.7677085518562995
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.7186136677338271
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.6726583964776838
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.8761897921434029
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.7677085518562995
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.6726583964776838
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.6296419601631102
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.8761897921434029
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.7677085518562995
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.6726583964776838
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.6296419601631102
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.8761897921434029
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.7677085518562995
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.7186136677338271
+Leave one temperature out,2 C,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.6726583964776838
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9245820450752703
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8890336167064263
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8548519580755692
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.9742169839012768
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.9490987317217005
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.9246281038424421
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.9126304140331817
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.9742169839012768
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.9490987317217005
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.9246281038424421
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.9126304140331817
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.9245820450752703
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8548519580755692
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.8219845194750917
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.790380771634109
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9742169839012768
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.9490987317217005
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.9246281038424421
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.9126304140331817
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.9742169839012768
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.9490987317217005
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.9246281038424421
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.9126304140331817
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.9245820450752703
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.8548519580755692
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.8219845194750917
+Leave one temperature out,2 C,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.790380771634109
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9308543747576038
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8980956983446043
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8664898670053695
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.9765829959137277
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.9537143479078318
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.9313812151257376
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.9204115365907328
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.9765829959137277
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.9537143479078318
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.9313812151257376
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.9204115365907328
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.9308543747576038
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8664898670053695
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.8359963097550602
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.8065758833850825
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9765829959137277
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.9537143479078318
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.9313812151257376
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.9204115365907328
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.9765829959137277
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.9537143479078318
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.9313812151257376
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.9204115365907328
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.9308543747576038
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.8664898670053695
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.8359963097550602
+Leave one temperature out,2 C,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.8065758833850825
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8930143624536873
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8495355280389052
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8495355280389052
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,1.0304860027780314
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,1.0304860027780314
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,1.0304860027780314
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,1.0304860027780314
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,1.0304860027780314
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,1.0304860027780314
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.9673411370359859
+Leave one temperature out,2 C,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.9673411370359859
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9012241496261008
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8532061825822248
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8532061825822248
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,1.0189115462246052
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,1.0189115462246052
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,1.0189115462246052
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,1.0189115462246052
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,1.0189115462246052
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,1.0189115462246052
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.982182143802527
+Leave one temperature out,2 C,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.982182143802527
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.7863346777612248
+Leave one temperature out,4 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7863346777612248
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.8961911465024791
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.8822684354506691
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.803158571069428
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7906811606894836
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.8961911465024791
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8822684354506691
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.803158571069428
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.7906811606894836
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.8961911465024791
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.8822684354506691
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.803158571069428
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7906811606894836
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.8961911465024791
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8822684354506691
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.803158571069428
+Leave one temperature out,4 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7906811606894836
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.7873870484217239
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7452774717776773
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.6199783640222741
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.58682182875823
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9354068742138222
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8853811752363887
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8749860203264733
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.8281916376156307
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.7873870484217239
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7452774717776773
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.6199783640222741
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.58682182875823
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9354068742138222
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8853811752363887
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8749860203264733
+Leave one temperature out,4 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.8281916376156307
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.9124536240477483
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.781423178005259
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.8325716160378696
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7130124106858072
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9503996682607961
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8139200827028902
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.9032595294302314
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.7735493765916266
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.9124536240477483
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.781423178005259
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.8325716160378696
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7130124106858072
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9503996682607961
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8139200827028902
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.9032595294302314
+Leave one temperature out,4 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7735493765916266
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.7915564876615155
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7445213551525597
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.6182009704998671
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.6108988878525503
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9820338638566514
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.9138998718482458
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8652533628827277
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.8409852612331219
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.7915564876615155
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7445213551525597
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.6182009704998671
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.6108988878525503
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9820338638566514
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.9138998718482458
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8652533628827277
+Leave one temperature out,4 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.8409852612331219
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.775143184156456
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7385845146979679
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.6656676558980817
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.6599240502058201
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9387121486549612
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8842495354165717
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8410326291518322
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.8283530215485877
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.775143184156456
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7385845146979679
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.6656676558980817
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.6599240502058201
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9387121486549612
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8842495354165717
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8410326291518322
+Leave one temperature out,4 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.8283530215485877
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8049673952447158
+Leave one temperature out,10 C,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.8049673952447158
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.900032830578903
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.8865920451414545
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.900032830578903
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8865920451414545
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.8100590961198725
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7979619479574018
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.900032830578903
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.8865920451414545
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.900032830578903
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8865920451414545
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8100590961198725
+Leave one temperature out,10 C,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7979619479574018
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7919705659084687
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7469948428621354
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.9159279970238035
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8639127761332754
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.8389240957320365
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7912818986470246
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.7919705659084687
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7469948428621354
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.9159279970238035
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8639127761332754
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8389240957320365
+Leave one temperature out,10 C,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7912818986470246
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7567397410229415
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.6278905669845517
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8476165942470578
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.7032939266911915
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.7184538908429814
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.5961236028966276
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.7567397410229415
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.6278905669845517
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.8476165942470578
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.7032939266911915
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.7184538908429814
+Leave one temperature out,10 C,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.5961236028966276
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.877869739378727
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7768540074299282
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,1.050736087571821
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8382643385238566
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.9731594565099175
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7776219302961961
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.877869739378727
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7768540074299282
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,1.050736087571821
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8382643385238566
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.9731594565099175
+Leave one temperature out,10 C,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7776219302961961
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.8962910531035866
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7530135645647494
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,1.0136232559478575
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8602421249420966
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.98507267101935
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7697787238148698
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.8962910531035866
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7530135645647494
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,1.0136232559478575
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8602421249420966
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.98507267101935
+Leave one temperature out,10 C,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7697787238148698
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8158745772003356
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8158745772003356
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8158745772003356
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8887688173573111
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8378826803523908
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Days only,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.7899100107067134
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.889001810133272
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8382121812332195
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.7903242184202341
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9352589037919625
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.9044775196445634
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8747092171221434
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.8866866137963307
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8524506426644529
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.8213832605847142
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.7586206896551724,0.9056981272491615
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.6551724137931034,0.8526732156182183
+Leave one cell out,Kim1998 Yeobong | 2 C | 21/0,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 21/0,2.0,0.5517241379310345,0.838993244815947
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.8022575134672792
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.8022575134672792
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.8022575134672792
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.8022575134672792
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.8752878674633798
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.7661288509285911
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.6705832881314561
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.6273764036304371
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.9368546488436718
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.8776966330599996
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.822274170956699
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.7958894659911746
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.9633775053708958
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.9280962178546505
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.8941070191009767
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.8775820972130601
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,1.021208603492599
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.8494147293769132
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.782016040615033
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.7733287244329541
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.9517241379310345,0.9383080959520248
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8827586206896552,0.8740947671141619
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8275862068965517,0.8227901694130092
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/10,2.0,0.8137931034482758,0.8106522383785253
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.7998234363881718
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.7998234363881718
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.7998234363881718
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.7998234363881718
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.8735398476691888
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.7630718654659097
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.6665736811197345
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.6230021169650858
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.933271077781334
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.8709949046231329
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.8128743533796815
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.7852850419762054
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.9618786843277262
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.9252106033640375
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.8899403578898621
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.8728126908982725
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,1.0117630733849245
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.8685667797919364
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.7876333600273302
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.7831683630350257
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9655172413793104,0.9572772303916505
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.9310344827586207,0.8783505986732657
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8620689655172413,0.820054172114853
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/15,2.0,0.8413793103448276,0.8166288847585298
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8197017325342164
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8197017325342164
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.8197017325342164
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.8197017325342164
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.89441313434103
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.7999748548817454
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.7565635613385868
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.7155080173487925
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8113494515914179
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.6582879325976946
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.5929524493490086
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.5341015531023877
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8113494569035404
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.6582879412176701
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.5929524590545557
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.5341015635931063
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.913839135871194
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.8226958172468477
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.7843787864766315
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.7407130086431881
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.9310344827586207,0.8940117441279353
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.6551724137931034,0.7980706838361673
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.5517241379310345,0.7679567716141945
+Leave one cell out,Kim1998 Yeobong | 2 C | 3/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 3/20,2.0,0.4482758620689655,0.6974252873563203
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.8068552146167045
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.8068552146167045
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.8068552146167045
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.8068552146167045
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.8792853527391937
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.7731427315416883
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.6798130794213771
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.6374621972726106
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9439874203622062
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.8911122498020925
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.8411987539438391
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.8173004238640121
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9664587265879708
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.9340424701980421
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.9027134963266825
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.8874452955535688
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9777914075875813
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.8081588836755929
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.7546272314342936
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.7533324980011675
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.9310344827586207,0.9179351568507953
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.8275862068965517,0.8372012629529983
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7586206896551724,0.7863700444298422
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/10,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/10,2.0,0.7241379310344828,0.7780277361319364
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.8041506845288072
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.8041506845288072
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.8041506845288072
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.8041506845288072
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.8770283832153536
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.7691787849653372
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.6745916261816998
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.6317536652318058
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.9400489897398647
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.8836921031109403
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.8307138687705357
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.805427965104474
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.964747760880727
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.9307382421243763
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.897927635055556
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.8819586569791131
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.9966648669376141
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.8143493013217735
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.7482759098355023
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.7335245537015299
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.9517241379310345,0.9142140990007298
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.8620689655172413,0.8202431717930975
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7931034482758621,0.763376275903144
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/15,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/15,2.0,0.7724137931034483,0.7542038621100385
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.8186199204990575
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.8186199204990575
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.8186199204990575
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Mean (no skill),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.8186199204990575
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.892500725823155
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.7965575455948584
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.7525258880673164
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Days only,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.710928187603322
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.7996210080779698
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.6393937565596286
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.571755681743471
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 fitted),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.5112726801789702
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.7996210232554183
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.6393937808320421
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.5717557088744257
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Kinetic (Q10 = respiration),Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.5112727092920683
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.8397260896480232
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.5945846291273856
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.5341426366592502
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,LightGBM,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.5341426366592502
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.896551724137931,0.8453749278328909
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.6758620689655173,0.6530344827586234
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.5862068965517241,0.6007816091954042
+Leave one cell out,Kim1998 Yeobong | 2 C | 8/20,Random forest,Kim1998,Kim1998 Yeobong | 2 C | 8/20,2.0,0.4827586206896552,0.5089885057471263
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.8090305975134915
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.8090305975134915
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.8090305975134915
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.8090305975134915
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.8988722514212479
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.8852855970011803
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.8079713243751032
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7957586577272544
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.8368823958211891
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7875674894112943
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.7003721444354134
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.659101367409403
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.9155864430345604
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7886667256458326
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.8382985346686782
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7220925620737814
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.8771105594522458
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.8119970545235338
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.7283058814165277
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7057301128736962
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.9130434782608696,0.8704065010873575
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.6956521739130436,0.7879445588278948
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.8152173913043479,0.8221359511454348
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0,4.0,0.7065217391304348,0.7492480469240285
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.8026367356209083
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8026367356209083
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8026367356209083
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.8026367356209083
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.8968016603280802
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8829553594202743
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8042532179672012
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.7918358323236786
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9386597082840037
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8838447194653632
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.8810820479558109
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.829629426541715
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,0.9539366148816882
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8162166288529866
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.9099950652119343
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.7786189279381613
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,1.1128826813666444
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8843036107296409
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.9873822394643011
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.8368164532418104
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.923913043478261,1.0793793154792484
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.8695652173913044,0.8812257903582474
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.9456521739130435,0.9762411696548983
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15,4.0,0.717391304347826,0.8188110767675554
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.8080335446130644
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.8080335446130644
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.8981672332514
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.8844920852829841
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7819762383855552
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7310719087024797
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7831519747816611
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.6649068562530813
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.7952951498991022
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7289695560171499
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.8152173913043479,0.8023640234677221
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0,10.0,0.7500000000000001,0.7272103989997842
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8079649538647276
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8079649538647276
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.8079649538647276
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.8079649538647276
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8982848397719988
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8846244475369701
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.8069156533642056
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7946447301141402
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.9204714778556786
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8715424588702125
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.847267741545817
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.8022299751302365
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8822562818014201
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.752258055094558
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.778376146778067
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.6636843946428926
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,1.0008227066396214
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.866241955163355
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.9038212725084127
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.7774993324134662
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,1.0018596338246404
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8152173913043479,0.8830609489775683
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.8043478260869567,0.869449192783747
+Leave one cell out,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15,10.0,0.7500000000000001,0.813194720847341
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.8054103286793348
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.8054103286793348
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.8054103286793348
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.8054103286793348
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.8975319545493758
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.8837771429054904
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.8055636094372229
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7932182264580279
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.823436750367474
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7726610180899892
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.6780480818557457
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.6362374778716449
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.9089447970830168
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7733600537568187
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.8261806441442866
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7029415971341026
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.8539294635389708
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7516608875860394
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.7106828835956602
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.6662554700312578
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.9041095890410958,0.8681270397906091
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7945205479452054,0.7292868654143231
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.8767123287671234,0.7768503402408383
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 21/0,4.0,0.7397260273972603,0.7125510495323123
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.7954721068152467
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.7954721068152467
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.7954721068152467
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7954721068152467
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.8947692257199948
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8806688103966777
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8006119672955592
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7879953495943843
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9345533095267478
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8796756898576508
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8733898883473973
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.8221038272666925
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9505594089501033
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8127909828401062
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.9035631899435697
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7726061162484649
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.961171001318447
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8513673002319552
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8713605780087873
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7763594407875717
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.1232876712328765,0.9284192305755112
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.863013698630137,0.8578927160278318
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,1.0547945205479452,0.8904077267872892
+Leave one cell out,Nunes2002 Chandler (fully red) | 4 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 4 C | 5/15,4.0,0.7808219178082192,0.7699929164983688
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.8096517585094762
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.8096517585094762
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.8985696870456792
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.8849450439928862
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.7911117612748123
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.744347251790227
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.7903887208149187
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.6751970114082938
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.8319552091821573
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7549493313232023
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7671232876712328,0.8486601117249577
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 21/0,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 21/0,10.0,0.7123287671232877,0.7497276132807698
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.8008441186336728
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8008441186336728
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8008441186336728
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Mean (no skill),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.8008441186336728
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.896413851819895
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8825190061784939
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8035577937345806
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Days only,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7911022616327293
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.9024921274714554
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8375931644471463
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8144920401479536
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 fitted),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7559212369374535
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.8644871843464966
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.7351976203534561
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.7473380918993335
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Kinetic (Q10 = respiration),Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.635568920757604
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.841605008049758
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.7928043094963411
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.8209582158792318
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,LightGBM,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7302898365573558
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,1.0273972602739727,0.8548830362216141
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8904109589041096,0.8188242091853606
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.7945205479452054,0.838113093282128
+Leave one cell out,Nunes2002 Chandler (fully red) | 10 C | 5/15,Random forest,Nunes2002,Nunes2002 Chandler (fully red) | 10 C | 5/15,10.0,0.8356164383561644,0.7536552180530739

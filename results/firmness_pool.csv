@@ -1,0 +1,56 @@
+study,group_id,temperature_c,o2_pct,co2_pct,cold_days,days_at_20c,retention,total_days,ca,cell
+Kim1998,Kim1998 Yeobong,2.0,21.0,0,8.0,0.0,0.7586206896551724,8.0,0,Kim1998 Yeobong | 2 C | 21/0
+Kim1998,Kim1998 Yeobong,2.0,21.0,0,12.0,0.0,0.6551724137931034,12.0,0,Kim1998 Yeobong | 2 C | 21/0
+Kim1998,Kim1998 Yeobong,2.0,21.0,0,16.0,0.0,0.5517241379310345,16.0,0,Kim1998 Yeobong | 2 C | 21/0
+Kim1998,Kim1998 Yeobong,2.0,3.0,10,8.0,0.0,0.9517241379310345,8.0,1,Kim1998 Yeobong | 2 C | 3/10
+Kim1998,Kim1998 Yeobong,2.0,3.0,10,16.0,0.0,0.8827586206896552,16.0,1,Kim1998 Yeobong | 2 C | 3/10
+Kim1998,Kim1998 Yeobong,2.0,3.0,10,24.0,0.0,0.8275862068965517,24.0,1,Kim1998 Yeobong | 2 C | 3/10
+Kim1998,Kim1998 Yeobong,2.0,3.0,10,28.0,0.0,0.8137931034482758,28.0,1,Kim1998 Yeobong | 2 C | 3/10
+Kim1998,Kim1998 Yeobong,2.0,3.0,15,8.0,0.0,0.9655172413793104,8.0,1,Kim1998 Yeobong | 2 C | 3/15
+Kim1998,Kim1998 Yeobong,2.0,3.0,15,16.0,0.0,0.9310344827586207,16.0,1,Kim1998 Yeobong | 2 C | 3/15
+Kim1998,Kim1998 Yeobong,2.0,3.0,15,24.0,0.0,0.8620689655172413,24.0,1,Kim1998 Yeobong | 2 C | 3/15
+Kim1998,Kim1998 Yeobong,2.0,3.0,15,28.0,0.0,0.8413793103448276,28.0,1,Kim1998 Yeobong | 2 C | 3/15
+Kim1998,Kim1998 Yeobong,2.0,3.0,20,8.0,0.0,0.9310344827586207,8.0,1,Kim1998 Yeobong | 2 C | 3/20
+Kim1998,Kim1998 Yeobong,2.0,3.0,20,16.0,0.0,0.6551724137931034,16.0,1,Kim1998 Yeobong | 2 C | 3/20
+Kim1998,Kim1998 Yeobong,2.0,3.0,20,20.0,0.0,0.5517241379310345,20.0,1,Kim1998 Yeobong | 2 C | 3/20
+Kim1998,Kim1998 Yeobong,2.0,3.0,20,24.0,0.0,0.4482758620689655,24.0,1,Kim1998 Yeobong | 2 C | 3/20
+Kim1998,Kim1998 Yeobong,2.0,8.0,10,8.0,0.0,0.9310344827586207,8.0,1,Kim1998 Yeobong | 2 C | 8/10
+Kim1998,Kim1998 Yeobong,2.0,8.0,10,16.0,0.0,0.8275862068965517,16.0,1,Kim1998 Yeobong | 2 C | 8/10
+Kim1998,Kim1998 Yeobong,2.0,8.0,10,24.0,0.0,0.7586206896551724,24.0,1,Kim1998 Yeobong | 2 C | 8/10
+Kim1998,Kim1998 Yeobong,2.0,8.0,10,28.0,0.0,0.7241379310344828,28.0,1,Kim1998 Yeobong | 2 C | 8/10
+Kim1998,Kim1998 Yeobong,2.0,8.0,15,8.0,0.0,0.9517241379310345,8.0,1,Kim1998 Yeobong | 2 C | 8/15
+Kim1998,Kim1998 Yeobong,2.0,8.0,15,16.0,0.0,0.8620689655172413,16.0,1,Kim1998 Yeobong | 2 C | 8/15
+Kim1998,Kim1998 Yeobong,2.0,8.0,15,24.0,0.0,0.7931034482758621,24.0,1,Kim1998 Yeobong | 2 C | 8/15
+Kim1998,Kim1998 Yeobong,2.0,8.0,15,28.0,0.0,0.7724137931034483,28.0,1,Kim1998 Yeobong | 2 C | 8/15
+Kim1998,Kim1998 Yeobong,2.0,8.0,20,8.0,0.0,0.896551724137931,8.0,1,Kim1998 Yeobong | 2 C | 8/20
+Kim1998,Kim1998 Yeobong,2.0,8.0,20,16.0,0.0,0.6758620689655173,16.0,1,Kim1998 Yeobong | 2 C | 8/20
+Kim1998,Kim1998 Yeobong,2.0,8.0,20,20.0,0.0,0.5862068965517241,20.0,1,Kim1998 Yeobong | 2 C | 8/20
+Kim1998,Kim1998 Yeobong,2.0,8.0,20,24.0,0.0,0.4827586206896552,24.0,1,Kim1998 Yeobong | 2 C | 8/20
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,21.0,0,7.0,0.0,0.9130434782608696,7.0,0,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,21.0,0,7.0,1.0,0.6956521739130436,8.0,0,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,21.0,0,14.0,0.0,0.8152173913043479,14.0,0,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,21.0,0,14.0,1.0,0.7065217391304348,15.0,0,Nunes2002 Chandler (3/4 coloured) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,5.0,15,7.0,0.0,0.923913043478261,7.0,1,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,5.0,15,7.0,1.0,0.8695652173913044,8.0,1,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,5.0,15,14.0,0.0,0.9456521739130435,14.0,1,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (3/4 coloured),4.0,5.0,15,14.0,1.0,0.717391304347826,15.0,1,Nunes2002 Chandler (3/4 coloured) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (3/4 coloured),10.0,21.0,0,7.0,0.0,0.8152173913043479,7.0,0,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0
+Nunes2002,Nunes2002 Chandler (3/4 coloured),10.0,21.0,0,7.0,1.0,0.7500000000000001,8.0,0,Nunes2002 Chandler (3/4 coloured) | 10 C | 21/0
+Nunes2002,Nunes2002 Chandler (3/4 coloured),10.0,5.0,15,7.0,0.0,0.8152173913043479,7.0,1,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15
+Nunes2002,Nunes2002 Chandler (3/4 coloured),10.0,5.0,15,7.0,1.0,0.8152173913043479,8.0,1,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15
+Nunes2002,Nunes2002 Chandler (3/4 coloured),10.0,5.0,15,14.0,0.0,0.8043478260869567,14.0,1,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15
+Nunes2002,Nunes2002 Chandler (3/4 coloured),10.0,5.0,15,14.0,1.0,0.7500000000000001,15.0,1,Nunes2002 Chandler (3/4 coloured) | 10 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),4.0,21.0,0,7.0,0.0,0.9041095890410958,7.0,0,Nunes2002 Chandler (fully red) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (fully red),4.0,21.0,0,7.0,1.0,0.7945205479452054,8.0,0,Nunes2002 Chandler (fully red) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (fully red),4.0,21.0,0,14.0,0.0,0.8767123287671234,14.0,0,Nunes2002 Chandler (fully red) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (fully red),4.0,21.0,0,14.0,1.0,0.7397260273972603,15.0,0,Nunes2002 Chandler (fully red) | 4 C | 21/0
+Nunes2002,Nunes2002 Chandler (fully red),4.0,5.0,15,7.0,0.0,1.1232876712328765,7.0,1,Nunes2002 Chandler (fully red) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),4.0,5.0,15,7.0,1.0,0.863013698630137,8.0,1,Nunes2002 Chandler (fully red) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),4.0,5.0,15,14.0,0.0,1.0547945205479452,14.0,1,Nunes2002 Chandler (fully red) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),4.0,5.0,15,14.0,1.0,0.7808219178082192,15.0,1,Nunes2002 Chandler (fully red) | 4 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),10.0,21.0,0,7.0,0.0,0.7671232876712328,7.0,0,Nunes2002 Chandler (fully red) | 10 C | 21/0
+Nunes2002,Nunes2002 Chandler (fully red),10.0,21.0,0,7.0,1.0,0.7123287671232877,8.0,0,Nunes2002 Chandler (fully red) | 10 C | 21/0
+Nunes2002,Nunes2002 Chandler (fully red),10.0,5.0,15,7.0,0.0,1.0273972602739727,7.0,1,Nunes2002 Chandler (fully red) | 10 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),10.0,5.0,15,7.0,1.0,0.8904109589041096,8.0,1,Nunes2002 Chandler (fully red) | 10 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),10.0,5.0,15,14.0,0.0,0.7945205479452054,14.0,1,Nunes2002 Chandler (fully red) | 10 C | 5/15
+Nunes2002,Nunes2002 Chandler (fully red),10.0,5.0,15,14.0,1.0,0.8356164383561644,15.0,1,Nunes2002 Chandler (fully red) | 10 C | 5/15

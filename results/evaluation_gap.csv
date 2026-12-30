@@ -1,0 +1,16 @@
+setting,target,r2
+Contest method: random 5-fold on synthetic rows,color_a,0.9933776436913835
+Contest method: random 5-fold on synthetic rows,decay_pct,0.9996112670224262
+Contest method: random 5-fold on synthetic rows,firmness_g,0.9960971189077533
+Contest method: random 5-fold on synthetic rows,off_flavor,0.9935572359676064
+Contest method: random 5-fold on synthetic rows,vitamin_c_mg100g,0.9977307672294625
+Leave one real point out (fill in an unmeasured day),color_a,0.7625289636232747
+Leave one real point out (fill in an unmeasured day),decay_pct,0.8096125499806207
+Leave one real point out (fill in an unmeasured day),firmness_g,0.9129154337124752
+Leave one real point out (fill in an unmeasured day),off_flavor,0.7795624962211677
+Leave one real point out (fill in an unmeasured day),vitamin_c_mg100g,0.9113746838017326
+Leave one condition out (an unseen gas mix),color_a,0.5592726183983027
+Leave one condition out (an unseen gas mix),decay_pct,0.6337497139626527
+Leave one condition out (an unseen gas mix),firmness_g,0.6503841350866885
+Leave one condition out (an unseen gas mix),off_flavor,0.5964849682547225
+Leave one condition out (an unseen gas mix),vitamin_c_mg100g,0.5761218167704177
