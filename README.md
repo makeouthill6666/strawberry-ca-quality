@@ -42,6 +42,19 @@ machine-learning models with simple shelf-life kinetics.
    UC Davis). With that Q10 fixed, the kinetic model predicts the held-out 4 °C data with a
    4.8-point error, against 10–11 points for LightGBM and random forest. (For held-out 10 °C the
    fitted-Q10 version did best, 4.5 points, and the respiration-Q10 version missed by 11.)
+6. **An 8-day voyage cannot separate the gas mixes.** The contest planned an 8-day sailing to Singapore. On day 8 all
+   six CA mixes have 0 % decay (air 3.7 %). They spread to 1.7–14.6 % by day 16 and 7.1–41.5 % by day 24. So these data
+   give no reason to fine-tune the mix for a voyage on schedule; 15 % CO2 matters as cover for a delay.
+7. **Shuffled measurements pass the contest's test.** With the measured values shuffled, so that gas and day say
+   nothing, the random split still gives R² 0.99–1.00. Leaving out one real point gives −0.37 to −0.49 on shuffled data
+   and 0.73–0.84 on the real data, so that test does tell them apart.
+8. **For an unseen mix, copying a neighbour is about as good as machine learning.** Taking the value measured at the
+   same CO2 and the other O2 level misses decay by 2.9 points and firmness by 7.0 g. The best models miss by 3.3 points
+   and 5.4 g.
+
+![Decay by voyage length, and the shuffled-data check](docs/figures/voyage_and_control.png)
+
+How these were calculated, what other studies say, and what a paper would still need: [docs/voyage.md](docs/voyage.md).
 
 ## What changed from the contest code
 
@@ -87,6 +100,7 @@ The augmented (synthetic) rows are generated at run time and are never presented
 pip install -r requirements.txt
 python -m strawberry_ca            # full run, a few minutes; writes results/ and docs/figures/
 python -m strawberry_ca --quick    # one seed, about 2 minutes
+python -m strawberry_ca.voyage     # findings 6 to 8, about 4 minutes
 pytest -q
 ```
 
@@ -101,6 +115,7 @@ strawberry_ca/
   models.py     mean / days-only / OLS / kinetic baselines, LightGBM, random forest, XGBoost
   evaluate.py   contest-style scores, leave-one-condition-out, leave-one-point-out, bootstrap CIs
   pooled.py     cross-study firmness retention with a Q10 kinetic model
+  voyage.py     decay by voyage length, shuffled-data check, lookup baseline, fruit needed
   plots.py, cli.py
 data/           measured values and literature values
 docs/           data sources and figures

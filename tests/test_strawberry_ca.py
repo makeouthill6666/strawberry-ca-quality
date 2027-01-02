@@ -85,3 +85,22 @@ def test_mean_baseline_has_zero_skill():
                        "o2_pct": 21, "co2_pct": 0, "y_true": [1.0, 2.0, 3.0], "y_pred": [2.0, 2.0, 2.0]})
     s = summarise(df)
     assert s.skill_vs_mean.iloc[0] == pytest.approx(0.0)
+
+
+def test_gas_mixes_arrive_alike_after_eight_days(kim):
+    day8 = kim[(kim.storage_days == 8) & (kim.co2_pct > 0)]
+    assert len(day8) == 6 and (day8.decay_pct == 0).all()
+
+
+def test_day_reached_lies_between_measured_days(kim):
+    from strawberry_ca.voyage import day_reached
+    assert day_reached(kim, 21, 0, 11.8) == pytest.approx(12)
+    assert day_reached(kim, 3, 15, 20) is None
+    assert 16 < day_reached(kim, 8, 15, 10) < 24
+
+
+def test_shuffled_data_still_score_well_on_a_random_split(kim):
+    from strawberry_ca.voyage import negative_control
+    c = negative_control(kim, repeats=2)
+    assert (c.random_split > 0.9).all()
+    assert c.leave_one_point_out.median() < 0.3
